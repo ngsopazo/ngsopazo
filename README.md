@@ -1,6 +1,6 @@
 # Hello everyone! ✨
 
-## My name is Natalia Gabriela Solano Opazo, and I'm currently a Master's student at the Ecology program at Unicamp. I'm working with Population Viability Analysis of the worldly endangered Lear's Maccaw (_Anodorhynchus leari_) alongside the Research and Conservation Group of the Lear's Maccaw (GPCA in portuguese, my native language). I'm a mother of two -- one poodle and one cat -- and still new to the programming world, learning and looking for all kinds of help :)
+### My name is Natalia Gabriela Solano Opazo, and I'm currently a Master's student at the Ecology program at Unicamp. I'm working with Population Viability Analysis of the worldly endangered Lear's Maccaw (_Anodorhynchus leari_) alongside the Research and Conservation Group of the Lear's Maccaw (GPCA in portuguese, my native language). I'm a mother of two -- one poodle and one cat -- and still new to the programming world, I'm learning and looking for all kinds of help :)
 
 This is Cocada, my firstborn:
 
